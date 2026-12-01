@@ -1,0 +1,13 @@
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\bin\Debug\net10.0\ProductAgent.Infrastructure.deps.json
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\bin\Debug\net10.0\ProductAgent.Infrastructure.dll
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\bin\Debug\net10.0\ProductAgent.Infrastructure.pdb
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ProductAgent.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ProductAgent.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ProductAgent.Infrastructure.AssemblyInfo.cs
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ProductAgent.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ProductAgent.Infrastructure.sourcelink.json
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ProductAgent.Infrastructure.dll
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\refint\ProductAgent.Infrastructure.dll
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ProductAgent.Infrastructure.pdb
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ref\ProductAgent.Infrastructure.dll
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Infrastructure\obj\Debug\net10.0\ProductA.2CDB8CA4.Up2Date

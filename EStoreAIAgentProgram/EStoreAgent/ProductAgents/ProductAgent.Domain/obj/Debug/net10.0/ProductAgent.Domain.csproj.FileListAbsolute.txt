@@ -1,0 +1,13 @@
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\bin\Debug\net10.0\ProductAgent.Domain.deps.json
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\bin\Debug\net10.0\ProductAgent.Domain.dll
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\bin\Debug\net10.0\ProductAgent.Domain.pdb
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ProductAgent.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ProductAgent.Domain.AssemblyInfoInputs.cache
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ProductAgent.Domain.AssemblyInfo.cs
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ProductAgent.Domain.csproj.CoreCompileInputs.cache
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ProductAgent.Domain.sourcelink.json
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ProductAgent.Domain.dll
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\refint\ProductAgent.Domain.dll
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ProductAgent.Domain.pdb
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ref\ProductAgent.Domain.dll
+C:\Users\dilip\OneDrive\Documents\EStoreAIAgentRepository\EStoreAIAgentProgram\EStoreAgent\ProductAgents\ProductAgent.Domain\obj\Debug\net10.0\ProductA.8C8D1882.Up2Date
