@@ -1,8 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "b28Vz9lgCHg=",
+  "dgSpecHash": "CM05Dkttnps=",
   "success": true,
   "projectFilePath": "C:\\Users\\dilip\\OneDrive\\Documents\\EStoreAIAgentRepository\\EStoreAIAgentProgram\\EStoreAgent\\ProductAgents\\ProductAgent.Application\\ProductAgent.Application.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\dilip\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\dilip\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\dilip\\.nuget\\packages\\microsoft.aspnetcore.http.features\\5.0.17\\microsoft.aspnetcore.http.features.5.0.17.nupkg.sha512",
+    "C:\\Users\\dilip\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\dilip\\.nuget\\packages\\microsoft.extensions.primitives\\5.0.1\\microsoft.extensions.primitives.5.0.1.nupkg.sha512"
+  ],
   "logs": []
 }

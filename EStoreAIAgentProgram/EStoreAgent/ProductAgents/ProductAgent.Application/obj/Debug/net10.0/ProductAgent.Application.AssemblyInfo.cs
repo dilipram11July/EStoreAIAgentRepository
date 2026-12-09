@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProductAgent.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+021d85b8a98e81f3931910ab54fb451e6d766f04")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e13c404a9e1bb5f56c8476b99e45f0ef8442a9ca")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProductAgent.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProductAgent.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
